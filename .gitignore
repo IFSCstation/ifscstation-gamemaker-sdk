@@ -1,0 +1,7 @@
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# GameMaker cache
+*.cache
